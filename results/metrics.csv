@@ -1,0 +1,5 @@
+Configuration,Learning_Rate,Batch_Size,Epochs,Weight_Decay,Accuracy,Precision_Weighted,Recall_Weighted,F1_Score_Weighted,Precision_Macro,Recall_Macro,F1_Score_Macro,Final_Train_Loss,Final_Val_Loss,Training_Time_Sec
+Baseline (Untrained Head),N/A,16,0,0.0,0.236,0.3192,0.236,0.1242,0.3192,0.236,0.1242,N/A,N/A,0.0
+Config 1 (Standard Fine-Tune),2e-05,16,2,0.0,0.916,0.9169,0.916,0.9163,0.9169,0.916,0.9163,0.4795,0.3905,292.22
+Config 2 (High Learning Rate),0.0001,16,2,0.0,0.906,0.906,0.906,0.9059,0.906,0.906,0.9059,0.2751,0.3069,293.54
+Config 3 (Large Batch & Regularized),2e-05,32,2,0.01,0.896,0.8982,0.896,0.8961,0.8982,0.896,0.8961,0.7474,0.6362,220.34
